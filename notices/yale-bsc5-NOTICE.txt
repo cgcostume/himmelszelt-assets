@@ -1,0 +1,8 @@
+catalog.gz and ReadMe are the files of CDS catalogue V/50, The Bright Star Catalogue, 5th Revised Ed. (Preliminary
+Version), Hoffleit D., Warren Jr W.H., Astronomical Data Center, NSSDC/ADC (1991), exactly as the CDS serves them
+(mirror: https://vizier.cfa.harvard.edu/ftp/cats/5/50/). Nothing in them is altered.
+Credit: Hoffleit, D., Warren Jr., W. H. (1991), The Bright Star Catalogue, 5th revised ed., Yale University
+Observatory; the Astronomical Data Center; CDS.
+Terms: not stated in the ReadMe. The ADC called its data public domain unless a ReadMe says otherwise; NASA's HEASARC
+writes that Yale University Observatory or the authors may still hold the copyright; Debian distributes the files
+unaltered only. Redistribute them unaltered, with this credit.
